@@ -95,11 +95,3 @@ campus-lost-found/
 
 ---
 
-## 💡 Viva / Presentation Discussion Points
-
-- **Why use LocalStorage?**
-  It provides zero-setup client-side persistence, enabling the portal to retain reported items even if the user refreshes or closes the browser window.
-- **How does live search work?**
-  An `input` event listener fires on the search field, combining the search string with active category and location filters to compute a filtered items list in memory and re-render the DOM efficiently.
-- **How is mobile responsiveness achieved?**
-  Using a mobile-first approach with flexible CSS Grid (`repeat(auto-fill, minmax(320px, 1fr))`) and media queries at `768px` and `992px` breakpoints to adapt navigation, form rows, and card layouts smoothly.
